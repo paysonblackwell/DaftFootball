@@ -1,0 +1,5742 @@
+{
+  "SEA": [
+    {
+      "name": "Sam Darnold",
+      "number": 14,
+      "position": "QB",
+      "bio": "Seeing Ghosts veteran slinging absolute chaos in Seattle’s 2026 offense.",
+      "uniqueMove": {
+        "id": "pl_darnold",
+        "name": "Sam Darnold: \"Seeing Ghosts!\"",
+        "primitive": "crowd_control",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 7.5,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#60A5FA",
+        "callout": "I’M SEEING GHOSTS OUT HERE!! 👻",
+        "fact": "Mic’d up on Monday Night Football, Sam Darnold famously confessed \"I’m seeing ghosts\"—now he makes defenders hallucinate too.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#B45309",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Zach Charbonnet",
+      "number": 26,
+      "position": "RB",
+      "bio": "Bowling-ball Seattle back who actively hunts defensive backs to truck.",
+      "uniqueMove": {
+        "id": "pl_charb",
+        "name": "Charbonnet Wrecking-Ball Truck",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 34,
+        "knockback": 15,
+        "speedMult": 2.35,
+        "damageMult": 1.5,
+        "tintColor": "#69BE28",
+        "callout": "TRUCK STICK ENGAGED!! 💥",
+        "fact": "Zach Charbonnet runs like a runaway cement mixer, regularly dragging 3 tacklers for extra yards.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Jaxon Smith-Njigba",
+      "number": 11,
+      "position": "WR",
+      "bio": "Seattle’s WR1 route-running technician who snaps ankles on slants.",
+      "uniqueMove": {
+        "id": "pl_jsn",
+        "name": "JSN Ankle-Snapping Juke",
+        "primitive": "flip_upside_down",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.4,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#69BE28",
+        "callout": "ANKLES IN THE SHADOW REALM!! 🙃",
+        "fact": "Jaxon Smith-Njigba broke out as Seattle’s premier receiver by leaving cornerbacks twisted upside down in the slot.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Cooper Kupp",
+      "number": 10,
+      "position": "WR",
+      "bio": "Yakima native returned home to Washington for ruthless chain-moving YAC.",
+      "uniqueMove": {
+        "id": "pl_kupp",
+        "name": "Triple-Crown Coffee Run",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.65,
+        "damageMult": 1.5,
+        "tintColor": "#002244",
+        "callout": "YAKIMA’S FINEST!! ☕",
+        "fact": "Former Super Bowl MVP Cooper Kupp returned to his home state of Washington to torture NFC West linebackers.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rashid Shaheed",
+      "number": 22,
+      "position": "WR",
+      "bio": "4.3-speed human missile who warps straight past prevent defenses.",
+      "uniqueMove": {
+        "id": "pl_shaheed",
+        "name": "Shaheed Deep-Bomb Warp",
+        "primitive": "mass_teleport",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#38BDF8",
+        "callout": "BLINK AND I’M IN THE END ZONE! 🌀",
+        "fact": "All-Pro returner and speedster Rashid Shaheed turns routine 5-yard checkdowns into instant teleportation touchdowns.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Devon Witherspoon",
+      "number": 21,
+      "position": "CB",
+      "bio": "5’11” ball of pure violent energy screaming off the slot blitz.",
+      "uniqueMove": {
+        "id": "pl_spoon",
+        "name": "Spoon Full of Violence",
+        "primitive": "cartoon_gore",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#DC2626",
+        "callout": "WELCOME TO SPOON ISLAND!! 🩸",
+        "fact": "Pro Bowl corner Devon Witherspoon hits running backs twice his size like a guided missile.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Leonard Williams",
+      "number": 99,
+      "position": "DL",
+      "bio": "300-lb \"Big Cat\" who literally ran back a 92-yard pick-six.",
+      "uniqueMove": {
+        "id": "pl_bigcat",
+        "name": "Big Cat 92-Yard Big-Man Rumbling",
+        "primitive": "big_head_mode",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#69BE28",
+        "targetEnemies": false,
+        "callout": "300-LB PICK-SIX ENERGY!! 🗿",
+        "fact": "Defensive lineman Leonard Williams set an NFL record for the longest interception return by a 300-pounder (92 yards!).",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Drew Lock",
+      "number": 2,
+      "position": "QB",
+      "bio": "Horse-Cock Lock energy—rapping Young Jeezy on the sideline waiting to enter.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Jalen Milroe",
+      "number": 6,
+      "position": "QB",
+      "bio": "4.3-speed dual-threat backup ready to sprint off the bench.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Byron Murphy II",
+      "number": 91,
+      "position": "DL",
+      "bio": "308-lb bowling ball dt waiting to bulldoze somebody.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    }
+  ],
+  "BUF": [
+    {
+      "name": "Josh Allen",
+      "number": 17,
+      "position": "QB",
+      "bio": "6’5” golden retriever in shorts who leaps directly over linebackers.",
+      "uniqueMove": {
+        "id": "pl_allen",
+        "name": "Josh Allen Linebacker Hurdle",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 15,
+        "speedMult": 2.5,
+        "damageMult": 1.5,
+        "tintColor": "#00338D",
+        "callout": "JUMPING STRAIGHT OVER YOU!! 🦘",
+        "fact": "Josh Allen treats grown NFL defenders like low patio furniture, routinely hurdling straight over tacklers in open space.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "James Cook III",
+      "number": 4,
+      "position": "RB",
+      "bio": "Slippery Bills burner slicing through frozen grass.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Khalil Shakir",
+      "number": 10,
+      "position": "WR",
+      "bio": "YAC magnet who refuses to go down on first contact.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Keon Coleman",
+      "number": 0,
+      "position": "WR",
+      "bio": "Macy’s clearance-rack winter coat enthusiast and jump-ball monster.",
+      "uniqueMove": {
+        "id": "pl_keon",
+        "name": "Macy’s Clearance Coat Flex",
+        "primitive": "big_head_mode",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FACC15",
+        "targetEnemies": false,
+        "callout": "GOT THIS COAT ON SALE AT MACY’S!!",
+        "fact": "Bills WR Keon Coleman went viral at his intro presser bragging about buying a yellow puffer jacket on sale at Macy’s.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Dalton Kincaid",
+      "number": 86,
+      "position": "WR",
+      "bio": "Seam-splitting tight end eating up the middle.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Greg Rousseau",
+      "number": 50,
+      "position": "DL",
+      "bio": "6’6” pterodactyl batting passes into orbit.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Matt Milano",
+      "number": 58,
+      "position": "LB",
+      "bio": "All-Pro heat-seeking missile across the flats.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (BUF)",
+      "number": 40,
+      "position": "RB",
+      "bio": "Buffalo benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (BUF)",
+      "number": 53,
+      "position": "WR",
+      "bio": "Buffalo benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (BUF)",
+      "number": 66,
+      "position": "LB",
+      "bio": "Buffalo benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "normal"
+      }
+    }
+  ],
+  "MIA": [
+    {
+      "name": "Kyle McCord",
+      "number": 6,
+      "position": "QB",
+      "bio": "Stepping into Miami’s track-meet offense amid QB chaos.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "De’Von Achane",
+      "number": 28,
+      "position": "RB",
+      "bio": "4.32 track sprinter who turns creases into video-game cheat codes.",
+      "uniqueMove": {
+        "id": "pl_achane",
+        "name": "Achane 22-MPH Warp Speed",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.85,
+        "damageMult": 1.5,
+        "tintColor": "#008E97",
+        "callout": "CAN’T TACKLE A BLUR!! ⚡",
+        "fact": "De’Von Achane regularly posts the fastest ball-carrier GPS speeds in the entire NFL.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Tyreek Hill",
+      "number": 10,
+      "position": "WR",
+      "bio": "The Cheetah—throws up the peace sign 20 yards before the end zone.",
+      "uniqueMove": {
+        "id": "pl_tyreek",
+        "name": "Cheetah Peace-Sign Warp",
+        "primitive": "mass_teleport",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FC4C02",
+        "callout": "✌️ SEE YA AT THE GOAL LINE!!",
+        "fact": "Tyreek Hill has been fined repeatedly for flashing the peace sign at trailing defensive backs mid-touchdown.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jaylen Waddle",
+      "number": 17,
+      "position": "WR",
+      "bio": "Penguin-waddling speedster turning slants into footraces.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Storm Duck",
+      "number": 29,
+      "position": "CB",
+      "bio": "Yes, his actual legal name is Storm Duck.",
+      "uniqueMove": {
+        "id": "pl_duck",
+        "name": "QUACK OF DOOM (Storm Duck)",
+        "primitive": "annoying_chant",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#008E97",
+        "chantText": "STORM!! 🦆 DUCK!! 🦆 STORM!! 🦆 DUCK!!",
+        "callout": "STORM DUCK LOCKDOWN!! 🦆",
+        "fact": "Miami DB Storm Duck owns one of the greatest real names in modern NFL history.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Chop Robinson",
+      "number": 44,
+      "position": "DL",
+      "bio": "Explosive edge rusher named \"Chop\" because he weighed 14 lbs at birth.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Jalen Ramsey",
+      "number": 5,
+      "position": "CB",
+      "bio": "Trash-talking lockdown corner who flips receivers for sport.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Waterboy Wally (MIA)",
+      "number": 41,
+      "position": "RB",
+      "bio": "Miami benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (MIA)",
+      "number": 54,
+      "position": "WR",
+      "bio": "Miami benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (MIA)",
+      "number": 67,
+      "position": "LB",
+      "bio": "Miami benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    }
+  ],
+  "NE": [
+    {
+      "name": "Drake Maye",
+      "number": 10,
+      "position": "QB",
+      "bio": "Rocket-armed franchise hope trying to exorcise the Post-Brady void.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "number": 38,
+      "position": "RB",
+      "bio": "Bruising back who either breaks 4 tackles or fumbles dramatically.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Tommy DeVito",
+      "number": 16,
+      "position": "WR",
+      "bio": "Pinched-fingers New Jersey folk hero moonlighting in New England.",
+      "uniqueMove": {
+        "id": "pl_devito",
+        "name": "Mom’s Chicken Cutlets Boost",
+        "primitive": "projectile",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "projectileIcon": "🤌",
+        "tintColor": "#C60C30",
+        "callout": "🤌 EYYY!! CUTLETS TIME!!",
+        "fact": "Tommy DeVito’s pinched-fingers touchdown celebration and Jersey cutlet lore became instant NFL legend.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "DeMario Douglas",
+      "number": 3,
+      "position": "WR",
+      "bio": "Tiny shifty \"Pop\" slot receiver.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Hunter Henry",
+      "number": 85,
+      "position": "WR",
+      "bio": "Red-zone security blanket.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Christian Gonzalez",
+      "number": 0,
+      "position": "CB",
+      "bio": "Smooth shutdown corner erasing WR1s.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Christian Barmore",
+      "number": 90,
+      "position": "DL",
+      "bio": "Interior wrecking ball.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "3rd-String Theo (NE)",
+      "number": 42,
+      "position": "RB",
+      "bio": "New England benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (NE)",
+      "number": 55,
+      "position": "WR",
+      "bio": "New England benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (NE)",
+      "number": 68,
+      "position": "LB",
+      "bio": "New England benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "NYJ": [
+    {
+      "name": "Geno Smith",
+      "number": 7,
+      "position": "QB",
+      "bio": "Full-circle return to the Jets—still refuses to write back.",
+      "uniqueMove": {
+        "id": "pl_geno",
+        "name": "They Wrote Me Off (I Ain’t Write Back)",
+        "primitive": "stat_reverse",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#125740",
+        "callout": "I AIN’T WRITE BACK THOUGH!! 🔄",
+        "fact": "Geno Smith dropped an all-time mic-drop quote after reviving his career: \"They wrote me off, I ain’t write back though.\"",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Breece Hall",
+      "number": 20,
+      "position": "RB",
+      "bio": "Home-run back stuck fighting the MetLife turf monster.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Garrett Wilson",
+      "number": 5,
+      "position": "WR",
+      "bio": "Acrobatic one-handed catch wizard.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Allen Lazard",
+      "number": 10,
+      "position": "WR",
+      "bio": "Giant blocking receiver.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tyler Conklin",
+      "number": 83,
+      "position": "WR",
+      "bio": "Hurdling tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Sauce Gardner",
+      "number": 1,
+      "position": "CB",
+      "bio": "Wearing a giant diamond \"Sauce\" chain while blanketing receivers.",
+      "uniqueMove": {
+        "id": "pl_sauce",
+        "name": "Lost in the Sauce Lock",
+        "primitive": "crowd_control",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#125740",
+        "callout": "ZERO SEPARATION!! 🥫",
+        "fact": "All-Pro corner Ahmad \"Sauce\" Gardner got his nickname at age 6 and built a real Buffalo Wild Wings sauce deal off it.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Quinnen Williams",
+      "number": 95,
+      "position": "DL",
+      "bio": "303-lb interior monster who famously sneezed and blessed himself in an interview.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Emergency Eddie (NYJ)",
+      "number": 43,
+      "position": "RB",
+      "bio": "New York benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Benchwarmer Bob (NYJ)",
+      "number": 56,
+      "position": "WR",
+      "bio": "New York benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Long-Snapper Larry (NYJ)",
+      "number": 69,
+      "position": "LB",
+      "bio": "New York benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "BAL": [
+    {
+      "name": "Lamar Jackson",
+      "number": 8,
+      "position": "QB",
+      "bio": "2x MVP ankle-breaker who outruns every linebacker on Earth.",
+      "uniqueMove": {
+        "id": "pl_lamar",
+        "name": "Lamar Spin-Move Ankle Break",
+        "primitive": "flip_upside_down",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#241773",
+        "callout": "WHOA!! BROKEN ANKLES!! 🙃",
+        "fact": "Lamar Jackson routinely makes Pro Bowl linebackers fall face-first onto the turf without touching them.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Derrick Henry",
+      "number": 22,
+      "position": "RB",
+      "bio": "247-lb King Henry—stiff-arms defenders into neighboring states.",
+      "uniqueMove": {
+        "id": "pl_henry",
+        "name": "King Henry Orbital Stiff-Arm",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 18,
+        "speedMult": 2.35,
+        "damageMult": 1.5,
+        "tintColor": "#241773",
+        "callout": "GET OFF ME LITTLE BOY!! 👑",
+        "fact": "Derrick Henry is built like a defensive end playing running back and owns the most terrifying stiff-arm in NFL history.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Zay Flowers",
+      "number": 4,
+      "position": "WR",
+      "bio": "Electric juke machine with elite touchdown celebrations.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Mark Andrews",
+      "number": 89,
+      "position": "WR",
+      "bio": "Red-zone tight end bulldozer.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Rashod Bateman",
+      "number": 7,
+      "position": "WR",
+      "bio": "Crisp deep-post route runner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Kyle Hamilton",
+      "number": 14,
+      "position": "S",
+      "bio": "6’4” Swiss-army-knife safety who plays every position on defense.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Roquan Smith",
+      "number": 0,
+      "position": "LB",
+      "bio": "Violent tackle-collecting machine.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (BAL)",
+      "number": 44,
+      "position": "RB",
+      "bio": "Baltimore benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (BAL)",
+      "number": 57,
+      "position": "WR",
+      "bio": "Baltimore benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (BAL)",
+      "number": 70,
+      "position": "LB",
+      "bio": "Baltimore benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    }
+  ],
+  "CIN": [
+    {
+      "name": "Joe Burrow",
+      "number": 9,
+      "position": "QB",
+      "bio": "Joe Shiesty—calmly smoking victory cigars behind a chaotic O-line.",
+      "uniqueMove": {
+        "id": "pl_burrow",
+        "name": "Joe Shiesty Ice-Cold Laser",
+        "primitive": "projectile",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "projectileIcon": "🧊",
+        "tintColor": "#FB4F14",
+        "callout": "COOLER THAN THE OTHER SIDE OF THE PILLOW! 🕶️",
+        "fact": "Joe Burrow’s icy poise and postgame victory cigars earned him the \"Joe Cool / Joe Shiesty\" moniker.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Chase Brown",
+      "number": 30,
+      "position": "RB",
+      "bio": "Explosive burst runner taking checkdowns to the house.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Ja’Marr Chase",
+      "number": 1,
+      "position": "WR",
+      "bio": "Always f***ing open—turns 5-yard slants into 80-yard TDs.",
+      "uniqueMove": {
+        "id": "pl_chase",
+        "name": "Triple-Crown Griddy Burn",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.75,
+        "damageMult": 1.5,
+        "tintColor": "#FB4F14",
+        "callout": "I’M ALWAYS OPEN!! 🔥",
+        "fact": "Ja’Marr Chase captured the NFL receiving Triple Crown and torches double-teams effortlessly.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tee Higgins",
+      "number": 5,
+      "position": "WR",
+      "bio": "6’4” jump-ball vacuum.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Mike Gesicki",
+      "number": 88,
+      "position": "WR",
+      "bio": "Awkwardest Griddy dancer in professional sports.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Trey Hendrickson",
+      "number": 91,
+      "position": "DL",
+      "bio": "Relentless sack leader.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Logan Wilson",
+      "number": 55,
+      "position": "LB",
+      "bio": "Ball-hawking middle linebacker.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Waterboy Wally (CIN)",
+      "number": 45,
+      "position": "RB",
+      "bio": "Cincinnati benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (CIN)",
+      "number": 58,
+      "position": "WR",
+      "bio": "Cincinnati benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (CIN)",
+      "number": 71,
+      "position": "LB",
+      "bio": "Cincinnati benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    }
+  ],
+  "CLE": [
+    {
+      "name": "Deshaun Watson",
+      "number": 4,
+      "position": "QB",
+      "bio": "Owner of the most infamous $230M fully guaranteed contract in NFL history.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Nick Chubb",
+      "number": 24,
+      "position": "RB",
+      "bio": "Silent Batman superhuman squatting 600+ lbs.",
+      "uniqueMove": {
+        "id": "pl_chubb",
+        "name": "Batman 600-lb Squat Truck",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 16,
+        "speedMult": 2.3,
+        "damageMult": 1.5,
+        "tintColor": "#FF3C00",
+        "callout": "... *SILENTLY TRUCKS 4 MEN*",
+        "fact": "Nick Chubb barely speaks 10 words a season while running through defenders like a freight train.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Jerry Jeudy",
+      "number": 3,
+      "position": "WR",
+      "bio": "Sharp route runner trying to survive Cleveland QB roulette.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "David Njoku",
+      "number": 85,
+      "position": "WR",
+      "bio": "Chief Njoku—hurdling safeties with theatrical flair.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Cedric Tillman",
+      "number": 19,
+      "position": "WR",
+      "bio": "Big-bodied physical target.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Denzel Ward",
+      "number": 21,
+      "position": "CB",
+      "bio": "4.32 lockdown corner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jeremiah Owusu-Koramoah",
+      "number": 6,
+      "position": "LB",
+      "bio": "Sideline-to-sideline blur.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "3rd-String Theo (CLE)",
+      "number": 46,
+      "position": "RB",
+      "bio": "Cleveland benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (CLE)",
+      "number": 59,
+      "position": "WR",
+      "bio": "Cleveland benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (CLE)",
+      "number": 72,
+      "position": "LB",
+      "bio": "Cleveland benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    }
+  ],
+  "PIT": [
+    {
+      "name": "Mason Rudolph",
+      "number": 2,
+      "position": "QB",
+      "bio": "Somehow keeps ending up back under center in Pittsburgh.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Jaylen Warren",
+      "number": 30,
+      "position": "RB",
+      "bio": "5’8” bowling ball of pure anger.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "George Pickens",
+      "number": 14,
+      "position": "WR",
+      "bio": "Makes impossible circus catches and starts fights on the same play.",
+      "uniqueMove": {
+        "id": "pl_pickens",
+        "name": "Pickens Circus-Catch Crashout",
+        "primitive": "cartoon_gore",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FFB612",
+        "callout": "IMPOSSIBLE CATCH + UNNECESSARY ROUGHNESS!! 🩸",
+        "fact": "George Pickens blends jaw-dropping gravity-defying grabs with pure AFC North chaos.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Pat Freiermuth",
+      "number": 88,
+      "position": "WR",
+      "bio": "\"MUUUUTH!\" chant magnet.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Calvin Austin III",
+      "number": 19,
+      "position": "WR",
+      "bio": "Tiny 4.32 jet-sweep blur.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "T.J. Watt",
+      "number": 90,
+      "position": "DL",
+      "bio": "Fumble-punching defensive terminator.",
+      "uniqueMove": {
+        "id": "pl_tjwatt",
+        "name": "T.J. Watt Peanut-Punch Strip",
+        "primitive": "steal_or_swap",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FFB612",
+        "callout": "GIMME THAT FOOTBALL!! 🥊",
+        "fact": "T.J. Watt leads his era in sacks and forced fumbles by literally punching the ball out of QBs’ hands.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Minkah Fitzpatrick",
+      "number": 39,
+      "position": "S",
+      "bio": "Center-field interception hawk.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Emergency Eddie (PIT)",
+      "number": 47,
+      "position": "RB",
+      "bio": "Pittsburgh benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Benchwarmer Bob (PIT)",
+      "number": 60,
+      "position": "WR",
+      "bio": "Pittsburgh benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Long-Snapper Larry (PIT)",
+      "number": 73,
+      "position": "LB",
+      "bio": "Pittsburgh benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "HOU": [
+    {
+      "name": "C.J. Stroud",
+      "number": 7,
+      "position": "QB",
+      "bio": "Pinpoint pocket sniper throwing effortless dimes.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Joe Mixon",
+      "number": 28,
+      "position": "RB",
+      "bio": "Workhorse back punishing tacklers.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Nico Collins",
+      "number": 12,
+      "position": "WR",
+      "bio": "6’4” deep-ball cheat code who towers over corners.",
+      "uniqueMove": {
+        "id": "pl_nico",
+        "name": "Nico 6’4” Mossing Towering Grab",
+        "primitive": "big_head_mode",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FACC15",
+        "callout": "TOO TALL FOR YOUR SECONDARY!!",
+        "fact": {
+          "targetEnemies": false,
+          "tint": "#A71930"
+        },
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tank Dell",
+      "number": 3,
+      "position": "WR",
+      "bio": "Shifty route demon impossible to square up.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Dalton Schultz",
+      "number": 86,
+      "position": "WR",
+      "bio": "3rd-down safety valve.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Will Anderson Jr.",
+      "number": 51,
+      "position": "DL",
+      "bio": "\"The Terminator\" collapsing pockets in 1.8 seconds.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Derek Stingley Jr.",
+      "number": 24,
+      "position": "CB",
+      "bio": "All-Pro ball-hawk.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (HOU)",
+      "number": 48,
+      "position": "RB",
+      "bio": "Houston benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (HOU)",
+      "number": 61,
+      "position": "WR",
+      "bio": "Houston benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (HOU)",
+      "number": 74,
+      "position": "LB",
+      "bio": "Houston benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    }
+  ],
+  "IND": [
+    {
+      "name": "Anthony Richardson Sr.",
+      "number": 5,
+      "position": "QB",
+      "bio": "6’4” 245-lb 4.43-speed alien throwing 70-yard moonshots off his back foot.",
+      "uniqueMove": {
+        "id": "pl_ar5",
+        "name": "AR-5 70-Yard Moonshot Cannon",
+        "primitive": "chaos_gamble",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#002C5F",
+        "callout": "EITHER A 70-YD TD OR INTO ROW 12!! 🚀",
+        "fact": "Anthony Richardson posted the highest athletic score in NFL Combine history—pure boom-or-bust fireworks.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Jonathan Taylor",
+      "number": 28,
+      "position": "RB",
+      "bio": "Breakaway rushing champ who turns one crease into 75 yards.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Michael Pittman Jr.",
+      "number": 11,
+      "position": "WR",
+      "bio": "Physical chain mover who loves contact.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Josh Downs",
+      "number": 1,
+      "position": "WR",
+      "bio": "Slippery slot separator.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Alec Pierce",
+      "number": 14,
+      "position": "WR",
+      "bio": "Deep-ball vertical specialist.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "DeForest Buckner",
+      "number": 99,
+      "position": "DL",
+      "bio": "6’7” interior giant.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Zaire Franklin",
+      "number": 44,
+      "position": "LB",
+      "bio": "NFL tackle leader.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Waterboy Wally (IND)",
+      "number": 40,
+      "position": "RB",
+      "bio": "Indianapolis benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (IND)",
+      "number": 53,
+      "position": "WR",
+      "bio": "Indianapolis benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (IND)",
+      "number": 66,
+      "position": "LB",
+      "bio": "Indianapolis benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "JAX": [
+    {
+      "name": "Trevor Lawrence",
+      "number": 16,
+      "position": "QB",
+      "bio": "6’6” surfer-hair franchise QB with legendary Pantene flow.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Travis Etienne Jr.",
+      "number": 1,
+      "position": "RB",
+      "bio": "Big-play speed back.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Brian Thomas Jr.",
+      "number": 7,
+      "position": "WR",
+      "bio": "6’3” 4.33 burner roasting corners deep.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tank Bigsby",
+      "number": 4,
+      "position": "RB",
+      "bio": "Named \"Tank\" and runs straight through brick walls.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Evan Engram",
+      "number": 17,
+      "position": "WR",
+      "bio": "Catch-machine tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Josh Hines-Allen",
+      "number": 41,
+      "position": "DL",
+      "bio": "Edge terror hunting QBs.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Travon Walker",
+      "number": 44,
+      "position": "DL",
+      "bio": "Former #1 overall athletic freak.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "3rd-String Theo (JAX)",
+      "number": 41,
+      "position": "RB",
+      "bio": "Jacksonville benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (JAX)",
+      "number": 54,
+      "position": "WR",
+      "bio": "Jacksonville benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (JAX)",
+      "number": 67,
+      "position": "LB",
+      "bio": "Jacksonville benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    }
+  ],
+  "TEN": [
+    {
+      "name": "Cam Ward",
+      "number": 1,
+      "position": "QB",
+      "bio": "Fearless young gunslinger extending plays out of thin air.",
+      "uniqueMove": {
+        "id": "pl_camward",
+        "name": "Cam Ward Back-Foot Improv",
+        "primitive": "mass_teleport",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#4B92DB",
+        "callout": "PLAY BROKE DOWN? EVEN BETTER!! 🌀",
+        "fact": "Cam Ward’s signature backyard improvisation turns doomed sacks into absurd off-platform lasers.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Tony Pollard",
+      "number": 20,
+      "position": "RB",
+      "bio": "Burst-speed slasher.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "spiky",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Calvin Ridley",
+      "number": 0,
+      "position": "WR",
+      "bio": "Crisp route specialist.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Chig Okonkwo",
+      "number": 85,
+      "position": "WR",
+      "bio": "Blazing-fast tight end who outruns corners.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tyjae Spears",
+      "number": 2,
+      "position": "RB",
+      "bio": "Elusive open-field jitterbug.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Jeffery Simmons",
+      "number": 98,
+      "position": "DL",
+      "bio": "\"Big Jeff\" tossing guards one-handed.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "L’Jarius Sneed",
+      "number": 38,
+      "position": "CB",
+      "bio": "Physical press-man bully.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Emergency Eddie (TEN)",
+      "number": 42,
+      "position": "RB",
+      "bio": "Tennessee benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Benchwarmer Bob (TEN)",
+      "number": 55,
+      "position": "WR",
+      "bio": "Tennessee benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Long-Snapper Larry (TEN)",
+      "number": 68,
+      "position": "LB",
+      "bio": "Tennessee benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    }
+  ],
+  "DEN": [
+    {
+      "name": "Bo Nix",
+      "number": 10,
+      "position": "QB",
+      "bio": "Started 61 college games—basically has a PhD in checkdowns and scrambles.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Javonte Williams",
+      "number": 33,
+      "position": "RB",
+      "bio": "Contact-balance bruiser.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Courtland Sutton",
+      "number": 14,
+      "position": "WR",
+      "bio": "Toe-tap sideline catch magician.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Marvin Mims Jr.",
+      "number": 19,
+      "position": "WR",
+      "bio": "All-Pro returner and jet-sweep burner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Devaughn Vele",
+      "number": 81,
+      "position": "WR",
+      "bio": "6’5” big-slot target.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Pat Surtain II",
+      "number": 2,
+      "position": "CB",
+      "bio": "Defensive Player of the Year—turns half the field into a black hole.",
+      "uniqueMove": {
+        "id": "pl_ps2",
+        "name": "PS2 No-Fly Zone Shutdown",
+        "primitive": "crowd_control",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FB4F14",
+        "callout": "NO FLY ZONE LOCKED!! ✈️",
+        "fact": "Pat Surtain II won NFL Defensive Player of the Year by making opposing WR1s completely disappear.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Nik Bonitto",
+      "number": 15,
+      "position": "DL",
+      "bio": "Lightning-quick strip-sack machine.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (DEN)",
+      "number": 43,
+      "position": "RB",
+      "bio": "Denver benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (DEN)",
+      "number": 56,
+      "position": "WR",
+      "bio": "Denver benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (DEN)",
+      "number": 69,
+      "position": "LB",
+      "bio": "Denver benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    }
+  ],
+  "KC": [
+    {
+      "name": "Patrick Mahomes",
+      "number": 15,
+      "position": "QB",
+      "bio": "Sidearm no-look wizard who somehow always finds a magic 3rd-and-15.",
+      "uniqueMove": {
+        "id": "pl_mahomes",
+        "name": "Mahomes No-Look Sidearm Magic",
+        "primitive": "flip_upside_down",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#E31837",
+        "callout": "SIDEWAYS NO-LOOK FIRST DOWN!! 🙃",
+        "fact": "Patrick Mahomes throws accurate passes while parallel to the ground, defying both physics and defensive coordinators.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Kenneth Walker III",
+      "number": 9,
+      "position": "RB",
+      "bio": "Explosive jump-cut superstar tearing up defenses in Kansas City.",
+      "uniqueMove": {
+        "id": "pl_k9",
+        "name": "K9 Jump-Cut Teleporter",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 2.4,
+        "damageMult": 1.5,
+        "tintColor": "#FFB81C",
+        "callout": "JUMP CUT TO THE HOUSE!! 💨",
+        "fact": "Kenneth Walker III’s absurd lateral jump-cuts leave tacklers diving at empty grass.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Travis Kelce",
+      "number": 87,
+      "position": "WR",
+      "bio": "87—improvises every route and still ends up 10 yards wide open.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Rashee Rice",
+      "number": 4,
+      "position": "WR",
+      "bio": "YAC bulldozer across the middle.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Xavier Worthy",
+      "number": 1,
+      "position": "WR",
+      "bio": "4.21 NFL Combine record holder—literal human cheat code.",
+      "uniqueMove": {
+        "id": "pl_worthy",
+        "name": "4.21 Combine Record Burn",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.9,
+        "damageMult": 1.5,
+        "tintColor": "#E31837",
+        "callout": "FASTEST MAN IN NFL HISTORY!! ⚡",
+        "fact": "Xavier Worthy shattered the NFL Combine 40-yard dash record at 4.21 seconds.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Chris Jones",
+      "number": 95,
+      "position": "DL",
+      "bio": "6’6” 310-lb game-wrecker.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Trent McDuffie",
+      "number": 22,
+      "position": "CB",
+      "bio": "All-Pro nickel blitzer.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Waterboy Wally (KC)",
+      "number": 44,
+      "position": "RB",
+      "bio": "Kansas City benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (KC)",
+      "number": 57,
+      "position": "WR",
+      "bio": "Kansas City benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (KC)",
+      "number": 70,
+      "position": "LB",
+      "bio": "Kansas City benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    }
+  ],
+  "LV": [
+    {
+      "name": "Fernando Mendoza",
+      "number": 15,
+      "position": "QB",
+      "bio": "Raiders’ new 2026 field general stepping straight into the Black Hole.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Ashton Jeanty",
+      "number": 2,
+      "position": "RB",
+      "bio": "Contact-balance freak who bounces off 4 tacklers like a pinball.",
+      "uniqueMove": {
+        "id": "pl_jeanty",
+        "name": "Jeanty Pinball Break-Tackle",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 16,
+        "speedMult": 2.35,
+        "damageMult": 1.5,
+        "tintColor": "#A5ACAF",
+        "callout": "CAN’T BRING ME DOWN!! 🎳",
+        "fact": "Heisman finalist Ashton Jeanty broke tackles at a historic rate by bouncing off defenders like a human bowling ball.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Brock Bowers",
+      "number": 89,
+      "position": "WR",
+      "bio": "Record-shattering tight end who runs like a wideout.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jakobi Meyers",
+      "number": 16,
+      "position": "WR",
+      "bio": "Sure-handed chain mover.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tre Tucker",
+      "number": 11,
+      "position": "WR",
+      "bio": "4.40 vertical burner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Maxx Crosby",
+      "number": 98,
+      "position": "DL",
+      "bio": "Mad Maxx—plays 100% of snaps fueled by pure relentless madness.",
+      "uniqueMove": {
+        "id": "pl_crosby",
+        "name": "Mad Maxx 100%-Snap Rampage",
+        "primitive": "cartoon_gore",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#DC2626",
+        "callout": "CONDOR SACK COMING!! 🦅🩸",
+        "fact": "Maxx Crosby plays nearly every single defensive snap and terrorizes QBs for 60 straight minutes.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Divine Deablo",
+      "number": 5,
+      "position": "LB",
+      "bio": "Literally named \"Holy Devil\"—peak Raider energy.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "3rd-String Theo (LV)",
+      "number": 45,
+      "position": "RB",
+      "bio": "Las Vegas benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (LV)",
+      "number": 58,
+      "position": "WR",
+      "bio": "Las Vegas benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (LV)",
+      "number": 71,
+      "position": "LB",
+      "bio": "Las Vegas benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "LAC": [
+    {
+      "name": "Justin Herbert",
+      "number": 10,
+      "position": "QB",
+      "bio": "6’6” laser cannon throwing 65-mph fastballs through ribcages.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "J.K. Dobbins",
+      "number": 27,
+      "position": "RB",
+      "bio": "Comeback slasher ripping chunk runs.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Ladd McConkey",
+      "number": 15,
+      "position": "WR",
+      "bio": "Hyper-shifty route separator with an elite old-timey name.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Quentin Johnston",
+      "number": 1,
+      "position": "WR",
+      "bio": "Big-play YAC weapon.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Will Dissly",
+      "number": 89,
+      "position": "WR",
+      "bio": "Uncle Will—pancake-blocking tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Derwin James Jr.",
+      "number": 3,
+      "position": "S",
+      "bio": "Hardest-hitting human Swiss Army knife in the AFC West.",
+      "uniqueMove": {
+        "id": "pl_derwin",
+        "name": "Derwin Power-Bomb Slam",
+        "primitive": "cartoon_gore",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#0080C6",
+        "callout": "SUPLEX CITY!! 🩸💥",
+        "fact": "Derwin James famously body-slammed Travis Kelce like a WWE superstar on Thursday Night Football.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Khalil Mack",
+      "number": 52,
+      "position": "DL",
+      "bio": "Future Hall-of-Fame edge rusher.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Emergency Eddie (LAC)",
+      "number": 46,
+      "position": "RB",
+      "bio": "Los Angeles benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Benchwarmer Bob (LAC)",
+      "number": 59,
+      "position": "WR",
+      "bio": "Los Angeles benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Long-Snapper Larry (LAC)",
+      "number": 72,
+      "position": "LB",
+      "bio": "Los Angeles benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    }
+  ],
+  "DAL": [
+    {
+      "name": "Dak Prescott",
+      "number": 4,
+      "position": "QB",
+      "bio": "\"HERE WE GOOO!!\" cadence echoes across every living room in America.",
+      "uniqueMove": {
+        "id": "pl_dak",
+        "name": "\"YEAH, HERE WE GOOO!!\" Cadence",
+        "primitive": "annoying_chant",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#041E42",
+        "chantText": "YEAH!! HERE WE GOOOOOO!! 🤠",
+        "callout": "YEAH!! HERE WE GOOOO!!",
+        "fact": "Dak Prescott’s booming \"Yeah, here we go!\" pre-snap cadence became the most memed audio clip in modern football.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rico Dowdle",
+      "number": 23,
+      "position": "RB",
+      "bio": "Hard-charging north-south runner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "CeeDee Lamb",
+      "number": 88,
+      "position": "WR",
+      "bio": "First-down nose-wipe superstar.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jake Ferguson",
+      "number": 87,
+      "position": "WR",
+      "bio": "Hurdling tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "KaVontae Turpin",
+      "number": 9,
+      "position": "WR",
+      "bio": "5’9” 4.31 blur spinning defenders out of their cleats.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Micah Parsons",
+      "number": 11,
+      "position": "DL",
+      "bio": "4.39-speed pass-rushing lion hunting QBs.",
+      "uniqueMove": {
+        "id": "pl_micah",
+        "name": "Micah 4.39 Lion Blitz",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 2.5,
+        "damageMult": 1.5,
+        "tintColor": "#041E42",
+        "callout": "LION IS ALWAYS HUNGRY!! 🦁",
+        "fact": "Micah Parsons runs a 4.39 forty at 245 lbs and wrecks entire offensive game plans single-handedly.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "DaRon Bland",
+      "number": 26,
+      "position": "CB",
+      "bio": "NFL single-season Pick-Six record holder (5 in one year!).",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (DAL)",
+      "number": 47,
+      "position": "RB",
+      "bio": "Dallas benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (DAL)",
+      "number": 60,
+      "position": "WR",
+      "bio": "Dallas benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (DAL)",
+      "number": 73,
+      "position": "LB",
+      "bio": "Dallas benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "NYG": [
+    {
+      "name": "Jaxson Dart",
+      "number": 6,
+      "position": "QB",
+      "bio": "Swashbuckling young gunslinger bringing chaotic moxie to New York.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Tyrone Tracy Jr.",
+      "number": 29,
+      "position": "RB",
+      "bio": "Converted WR breaking ankles out of the backfield.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Malik Nabers",
+      "number": 1,
+      "position": "WR",
+      "bio": "Electric Leek—target vacuum turning every snap into fireworks.",
+      "uniqueMove": {
+        "id": "pl_nabers",
+        "name": "Nabers Sideline Ankle-Breaker",
+        "primitive": "flip_upside_down",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#0B2265",
+        "callout": "LEEK IS UNGUARDABLE!! 🙃",
+        "fact": "Malik Nabers shattered rookie reception records by torching double-teams in his very first season.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Wan’Dale Robinson",
+      "number": 17,
+      "position": "WR",
+      "bio": "Pinball slot receiver.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Theo Johnson",
+      "number": 84,
+      "position": "WR",
+      "bio": "6’6” athletic tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#9CA3AF",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Dexter Lawrence II",
+      "number": 97,
+      "position": "DL",
+      "bio": "340-lb \"Sexy Dexy\" hitting a hip-shake dance after every sack.",
+      "uniqueMove": {
+        "id": "pl_dexy",
+        "name": "Sexy Dexy 340-lb Hip Shake",
+        "primitive": "big_head_mode",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#A71930",
+        "targetEnemies": false,
+        "callout": "SEXY DEXY IN THE BACKFIELD!! 💃",
+        "fact": "340-pound All-Pro nose tackle Dexter Lawrence moves like a ballerina and celebrates sacks with an iconic dance.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Brian Burns",
+      "number": 0,
+      "position": "DL",
+      "bio": "Spider-Man edge rusher.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Waterboy Wally (NYG)",
+      "number": 48,
+      "position": "RB",
+      "bio": "New York benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (NYG)",
+      "number": 61,
+      "position": "WR",
+      "bio": "New York benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (NYG)",
+      "number": 74,
+      "position": "LB",
+      "bio": "New York benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    }
+  ],
+  "PHI": [
+    {
+      "name": "Jalen Hurts",
+      "number": 1,
+      "position": "QB",
+      "bio": "Squats 600 lbs and converts 4th-and-1 before the defense even blinks.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Saquon Barkley",
+      "number": 26,
+      "position": "RB",
+      "bio": "2,000-yard superhero who literally hurdled a defender BACKWARDS.",
+      "uniqueMove": {
+        "id": "pl_saquon",
+        "name": "Saquon Backwards Hurdle Flip",
+        "primitive": "flip_upside_down",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#004C54",
+        "callout": "REVERSE HURDLE OVER YOUR HEAD!! 🙃",
+        "fact": "Saquon Barkley broke the internet by spinning and hurdling backwards over a Jaguars defender mid-stride.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "A.J. Brown",
+      "number": 11,
+      "position": "WR",
+      "bio": "Reads self-help books on the sideline between 100-yard games.",
+      "uniqueMove": {
+        "id": "pl_ajb",
+        "name": "Sideline Book-Club Focus",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.65,
+        "damageMult": 1.5,
+        "tintColor": "#004C54",
+        "callout": "INNER EXCELLENCE UNLOCKED! 📖",
+        "fact": "A.J. Brown went viral during the playoffs for calmly reading \"Inner Excellence\" on the bench between drives.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "DeVonta Smith",
+      "number": 6,
+      "position": "WR",
+      "bio": "The Slim Reaper—170 lbs of pure smooth route precision.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Dallas Goedert",
+      "number": 88,
+      "position": "WR",
+      "bio": "Stiff-arming tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jalen Carter",
+      "number": 98,
+      "position": "DL",
+      "bio": "Unblockable interior menace.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Cooper DeJean",
+      "number": 33,
+      "position": "CB",
+      "bio": "Super Bowl Pick-Six birthday legend.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "3rd-String Theo (PHI)",
+      "number": 40,
+      "position": "RB",
+      "bio": "Philadelphia benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (PHI)",
+      "number": 53,
+      "position": "WR",
+      "bio": "Philadelphia benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (PHI)",
+      "number": 66,
+      "position": "LB",
+      "bio": "Philadelphia benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    }
+  ],
+  "WAS": [
+    {
+      "name": "Jayden Daniels",
+      "number": 5,
+      "position": "QB",
+      "bio": "Smiling ice-veined dual-threat phenom throwing miracle Hail Marys.",
+      "uniqueMove": {
+        "id": "pl_jd5",
+        "name": "JD5 Miracle Hail Mary",
+        "primitive": "chaos_gamble",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FFB612",
+        "callout": "TIPPED IN THE END ZONE!! 🙏",
+        "fact": "Jayden Daniels stunned the NFL with a 52-yard walk-off Hail Mary and ice-cold 4th-down magic.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Brian Robinson Jr.",
+      "number": 8,
+      "position": "RB",
+      "bio": "Big-hat-wearing power back.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Terry McLaurin",
+      "number": 17,
+      "position": "WR",
+      "bio": "Scary Terry—haunting cornerbacks since 2019.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Zach Ertz",
+      "number": 86,
+      "position": "WR",
+      "bio": "Timeless 3rd-down chain mover.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "spiky",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Luke McCaffrey",
+      "number": 12,
+      "position": "WR",
+      "bio": "Route-running speedster.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Frankie Luvu",
+      "number": 4,
+      "position": "LB",
+      "bio": "Leaps over the entire O-line trying to time the snap count.",
+      "uniqueMove": {
+        "id": "pl_luvu",
+        "name": "Luvu Premature Offside Leap",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 2.5,
+        "damageMult": 1.5,
+        "tintColor": "#5A1414",
+        "callout": "JUMPING THE SNAP AGAIN!! 🦘",
+        "fact": "Linebacker Frankie Luvu famously vaulted over the Eagles’ offensive line multiple consecutive snaps in the NFC Championship.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Bobby Wagner",
+      "number": 54,
+      "position": "LB",
+      "bio": "Future Hall-of-Fame tackling machine.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Emergency Eddie (WAS)",
+      "number": 41,
+      "position": "RB",
+      "bio": "Washington benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Benchwarmer Bob (WAS)",
+      "number": 54,
+      "position": "WR",
+      "bio": "Washington benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Long-Snapper Larry (WAS)",
+      "number": 67,
+      "position": "LB",
+      "bio": "Washington benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    }
+  ],
+  "CHI": [
+    {
+      "name": "Caleb Williams",
+      "number": 18,
+      "position": "QB",
+      "bio": "Painted-nails Houdini escaping 4 tacklers to throw off-platform dimes.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "D’Andre Swift",
+      "number": 4,
+      "position": "RB",
+      "bio": "Open-field ankle-breaker.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "DJ Moore",
+      "number": 2,
+      "position": "WR",
+      "bio": "YAC monster carrying the passing game.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Rome Odunze",
+      "number": 15,
+      "position": "WR",
+      "bio": "6’3” contested-catch star.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Cole Kmet",
+      "number": 85,
+      "position": "WR",
+      "bio": "Hometown tight end who also moonlights as emergency long snapper.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Montez Sweat",
+      "number": 98,
+      "position": "DL",
+      "bio": "6’6” pass-rush predator.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Jaylon Johnson",
+      "number": 1,
+      "position": "CB",
+      "bio": "All-Pro shutdown corner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (CHI)",
+      "number": 42,
+      "position": "RB",
+      "bio": "Chicago benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (CHI)",
+      "number": 55,
+      "position": "WR",
+      "bio": "Chicago benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (CHI)",
+      "number": 68,
+      "position": "LB",
+      "bio": "Chicago benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    }
+  ],
+  "DET": [
+    {
+      "name": "Jared Goff",
+      "number": 16,
+      "position": "QB",
+      "bio": "Chanted across every Detroit arena—surgical play-action assassin.",
+      "uniqueMove": {
+        "id": "pl_goff",
+        "name": "\"JA-RED GOFF!\" Stadium Chant",
+        "primitive": "annoying_chant",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#0076B6",
+        "chantText": "JA-RED GOFF!! 👏 JA-RED GOFF!! 👏",
+        "callout": "JA-RED GOFF!! JA-RED GOFF!!",
+        "fact": "Detroit fans started chanting \"Ja-red Goff!\" at Red Wings, Pistons, Tigers, and even random concerts across Michigan.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Jahmyr Gibbs",
+      "number": 0,
+      "position": "RB",
+      "bio": "Sonic—22 mph home-run weapon scoring from anywhere on the grass.",
+      "uniqueMove": {
+        "id": "pl_gibbs",
+        "name": "Sonic 22-MPH Spin Dash",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.85,
+        "damageMult": 1.5,
+        "tintColor": "#0076B6",
+        "callout": "SONIC & KNUCKLES BABY!! 💨",
+        "fact": "Jahmyr Gibbs (\"Sonic\") and David Montgomery (\"Knuckles\") formed the NFL’s deadliest one-two rushing duo.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Amon-Ra St. Brown",
+      "number": 14,
+      "position": "WR",
+      "bio": "Memorized all 16 WRs drafted ahead of him out of pure petty fuel.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jameson Williams",
+      "number": 9,
+      "position": "WR",
+      "bio": "Waymo—deep-ball nitro boost.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Sam LaPorta",
+      "number": 87,
+      "position": "WR",
+      "bio": "All-Pro tight end weapon.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Aidan Hutchinson",
+      "number": 97,
+      "position": "DL",
+      "bio": "Hometown sack machine with relentless spin moves.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Brian Branch",
+      "number": 32,
+      "position": "S",
+      "bio": "Mouthpiece-in-helmet violent tackler.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Waterboy Wally (DET)",
+      "number": 43,
+      "position": "RB",
+      "bio": "Detroit benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (DET)",
+      "number": 56,
+      "position": "WR",
+      "bio": "Detroit benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (DET)",
+      "number": 69,
+      "position": "LB",
+      "bio": "Detroit benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    }
+  ],
+  "GB": [
+    {
+      "name": "Jordan Love",
+      "number": 10,
+      "position": "QB",
+      "bio": "Back-foot fadeaway magician keeping Green Bay’s 30-year QB streak alive.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Josh Jacobs",
+      "number": 8,
+      "position": "RB",
+      "bio": "Violent downhill runner shedding tacklers all afternoon.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Jayden Reed",
+      "number": 11,
+      "position": "WR",
+      "bio": "Jet-sweep & slot Swiss Army knife.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Christian Watson",
+      "number": 9,
+      "position": "WR",
+      "bio": "6’4” 4.36 stride burner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tucker Kraft",
+      "number": 85,
+      "position": "WR",
+      "bio": "YAC-hungry tight end who genuinely enjoys getting hit.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Xavier McKinney",
+      "number": 29,
+      "position": "S",
+      "bio": "Interception magnet in the deep middle.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rashan Gary",
+      "number": 52,
+      "position": "DL",
+      "bio": "Power-rushing edge bully.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "3rd-String Theo (GB)",
+      "number": 44,
+      "position": "RB",
+      "bio": "Green Bay benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (GB)",
+      "number": 57,
+      "position": "WR",
+      "bio": "Green Bay benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (GB)",
+      "number": 70,
+      "position": "LB",
+      "bio": "Green Bay benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    }
+  ],
+  "MIN": [
+    {
+      "name": "Kyler Murray",
+      "number": 1,
+      "position": "QB",
+      "bio": "5’10” scrambling wizard bringing electric chaos to Minnesota in 2026.",
+      "uniqueMove": {
+        "id": "pl_kyler",
+        "name": "Kyler Toddler-With-Phone Scramble",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.85,
+        "damageMult": 1.5,
+        "tintColor": "#4F2683",
+        "callout": "CAN’T CATCH ME!! 🏃‍♂️💨",
+        "fact": "Fans famously joke that Kyler Murray scrambles around defenders like a tiny toddler running off with your unlocked phone.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Aaron Jones Sr.",
+      "number": 33,
+      "position": "RB",
+      "bio": "Sombrero-wearing versatile weapon.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Justin Jefferson",
+      "number": 18,
+      "position": "WR",
+      "bio": "Jets—arguably the best WR on Earth, hitting the Griddy at 21 mph.",
+      "uniqueMove": {
+        "id": "pl_jjettas",
+        "name": "JJettas Griddy Hypnosis",
+        "primitive": "crowd_control",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#FFC62F",
+        "callout": "HIT THE GRIDDY ON ’EM!! 🕺",
+        "fact": "Justin Jefferson popularized the Griddy worldwide and catches triple-covered 4th-and-18 miracles.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jordan Addison",
+      "number": 3,
+      "position": "WR",
+      "bio": "Silky deep-ball threat.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "T.J. Hockenson",
+      "number": 87,
+      "position": "WR",
+      "bio": "Big-bodied seam crusher.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jonathan Greenard",
+      "number": 58,
+      "position": "DL",
+      "bio": "Relentless edge disruptor.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Andrew Van Ginkel",
+      "number": 43,
+      "position": "LB",
+      "bio": "Thor-haired screen-pass pick-six specialist.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Emergency Eddie (MIN)",
+      "number": 45,
+      "position": "RB",
+      "bio": "Minnesota benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Benchwarmer Bob (MIN)",
+      "number": 58,
+      "position": "WR",
+      "bio": "Minnesota benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Long-Snapper Larry (MIN)",
+      "number": 71,
+      "position": "LB",
+      "bio": "Minnesota benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    }
+  ],
+  "ATL": [
+    {
+      "name": "Michael Penix Jr.",
+      "number": 9,
+      "position": "QB",
+      "bio": "Lefty laser cannon firing 55-yard ropes into tight windows.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Bijan Robinson",
+      "number": 7,
+      "position": "RB",
+      "bio": "Human joystick whose juke moves violate local gravity laws.",
+      "uniqueMove": {
+        "id": "pl_bijan",
+        "name": "Bijan Mustard-Slick Juke",
+        "primitive": "flip_upside_down",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#A71930",
+        "callout": "DIJON BIJAN!! 🙃",
+        "fact": "Bijan Robinson even sells his own gourmet \"Bijan Mustardson\" Dijon mustard while breaking defenders’ ankles.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Drake London",
+      "number": 5,
+      "position": "WR",
+      "bio": "6’4” contested-catch bully.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Darnell Mooney",
+      "number": 1,
+      "position": "WR",
+      "bio": "4.38 vertical stretcher.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Kyle Pitts",
+      "number": 8,
+      "position": "WR",
+      "bio": "6’6” unicorn tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jessie Bates III",
+      "number": 3,
+      "position": "S",
+      "bio": "Ball-hawking All-Pro safety.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "A.J. Terrell Jr.",
+      "number": 24,
+      "position": "CB",
+      "bio": "Sticky cover corner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (ATL)",
+      "number": 46,
+      "position": "RB",
+      "bio": "Atlanta benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (ATL)",
+      "number": 59,
+      "position": "WR",
+      "bio": "Atlanta benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (ATL)",
+      "number": 72,
+      "position": "LB",
+      "bio": "Atlanta benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    }
+  ],
+  "CAR": [
+    {
+      "name": "Bryce Young",
+      "number": 9,
+      "position": "QB",
+      "bio": "Calm point-guard scrambler fighting to prove the doubters wrong.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Chuba Hubbard",
+      "number": 30,
+      "position": "RB",
+      "bio": "Tough Canadian workhorse carrying Carolina’s ground attack.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Xavier Legette",
+      "number": 17,
+      "position": "WR",
+      "bio": "Raccoon-eating South Carolina accent legend with 4.39 wheels.",
+      "uniqueMove": {
+        "id": "pl_legette",
+        "name": "Legette Raccoon-Stew Rush",
+        "primitive": "cartoon_gore",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 34,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#0085CA",
+        "callout": "YOU EVER EAT RACCOON?! 🦝🩸",
+        "fact": "Panthers WR Xavier Legette went instantly viral for his thick Mullins, SC accent and enthusiastically recommending Thanksgiving raccoon.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Adam Thielen",
+      "number": 19,
+      "position": "WR",
+      "bio": "Crafty veteran route technician.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Jalen Coker",
+      "number": 18,
+      "position": "WR",
+      "bio": "Undrafted breakout receiver.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Derrick Brown",
+      "number": 95,
+      "position": "DL",
+      "bio": "320-lb tackle-record-breaking monster.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "spiky",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Jaycee Horn",
+      "number": 8,
+      "position": "CB",
+      "bio": "Physical lockdown corner.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Waterboy Wally (CAR)",
+      "number": 47,
+      "position": "RB",
+      "bio": "Carolina benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (CAR)",
+      "number": 60,
+      "position": "WR",
+      "bio": "Carolina benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "flow",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (CAR)",
+      "number": 73,
+      "position": "LB",
+      "bio": "Carolina benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "NO": [
+    {
+      "name": "Spencer Rattler",
+      "number": 2,
+      "position": "QB",
+      "bio": "Gunslinger letting it rip in the Superdome.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Alvin Kamara",
+      "number": 41,
+      "position": "RB",
+      "bio": "Airheads-candy-powered gliding legend who once scored 6 TDs on Christmas.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Chris Olave",
+      "number": 12,
+      "position": "WR",
+      "bio": "Effortless deep route glider.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Taysom Hill",
+      "number": 7,
+      "position": "WR",
+      "bio": "Literally plays QB, RB, TE, FB, and punt protector simultaneously.",
+      "uniqueMove": {
+        "id": "pl_taysom",
+        "name": "Taysom Plays All 11 Positions",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 2.4,
+        "damageMult": 1.5,
+        "tintColor": "#D3BC8D",
+        "callout": "IS HE QB? RB? TE? YES!! 💥",
+        "fact": "Taysom Hill is a 221-lb Swiss Army wrecking ball who lines up at 5 positions in a single drive.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Juwan Johnson",
+      "number": 83,
+      "position": "WR",
+      "bio": "Converted WR red-zone target.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "short",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Kool-Aid McKinstry",
+      "number": 14,
+      "position": "CB",
+      "bio": "OH YEAH! Smashes straight through offensive screens.",
+      "uniqueMove": {
+        "id": "pl_koolaid",
+        "name": "KOOL-AID WALL SMASH!",
+        "primitive": "big_head_mode",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#E5002B",
+        "targetEnemies": false,
+        "callout": "OH YEAAAAAH!! 🧃💥",
+        "fact": "Ga’Quincy \"Kool-Aid\" McKinstry got his nickname from his grandma and plays corner like a flying pitcher of cherry punch.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Demario Davis",
+      "number": 56,
+      "position": "LB",
+      "bio": "Timeless headband-wearing defensive general.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "3rd-String Theo (NO)",
+      "number": 48,
+      "position": "RB",
+      "bio": "New Orleans benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (NO)",
+      "number": 61,
+      "position": "WR",
+      "bio": "New Orleans benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#D97706",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (NO)",
+      "number": 74,
+      "position": "LB",
+      "bio": "New Orleans benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "beard",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    }
+  ],
+  "TB": [
+    {
+      "name": "Baker Mayfield",
+      "number": 6,
+      "position": "QB",
+      "bio": "Walk-on chaos gremlin headbutting teammates without a helmet.",
+      "uniqueMove": {
+        "id": "pl_baker",
+        "name": "Baker Helmetless Headbutt",
+        "primitive": "chaos_gamble",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#D50A0A",
+        "callout": "LET’S GO BABY!! *HEADBUTT*",
+        "fact": "Baker Mayfield radiates pure unfiltered underdog energy—from planting college flags to stiff-arming Nick Bosa.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Bucky Irving",
+      "number": 7,
+      "position": "RB",
+      "bio": "5’9” pinball wizard making linebackers look silly.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Mike Evans",
+      "number": 13,
+      "position": "WR",
+      "bio": "11+ straight 1,000-yard seasons—automatic Hall of Famer.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Chris Godwin",
+      "number": 14,
+      "position": "WR",
+      "bio": "Fearless slot bulldozer.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "bald",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Cade Otton",
+      "number": 88,
+      "position": "WR",
+      "bio": "Reliable tight end safety net.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "mohawk",
+        "hairColor": "#9CA3AF",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Vita Vea",
+      "number": 50,
+      "position": "DL",
+      "bio": "347-lb Polynesian boulder moving offensive linemen like lawn chairs.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Antoine Winfield Jr.",
+      "number": 31,
+      "position": "S",
+      "bio": "Peace-sign-flashing strip-sack safety.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Emergency Eddie (TB)",
+      "number": 40,
+      "position": "RB",
+      "bio": "Tampa Bay benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "dreads",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Benchwarmer Bob (TB)",
+      "number": 53,
+      "position": "WR",
+      "bio": "Tampa Bay benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Long-Snapper Larry (TB)",
+      "number": 66,
+      "position": "LB",
+      "bio": "Tampa Bay benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    }
+  ],
+  "ARI": [
+    {
+      "name": "Josh Johnson",
+      "number": 17,
+      "position": "QB",
+      "bio": "Played for 14 different NFL teams—literally knows every playbook on Earth.",
+      "uniqueMove": {
+        "id": "pl_jjohnson",
+        "name": "14-Team Journeyman Teleport",
+        "primitive": "mass_teleport",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#97233F",
+        "callout": "I’VE PLAYED FOR YOUR TEAM TOO!! 🌀",
+        "fact": "Veteran QB Josh Johnson has been signed by 14 different NFL franchises—an all-time league journeyman record.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "none",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "James Conner",
+      "number": 6,
+      "position": "RB",
+      "bio": "Relentless stiff-arming power back.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Marvin Harrison Jr.",
+      "number": 18,
+      "position": "WR",
+      "bio": "6’4” Hall-of-Fame pedigree route machine.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Trey McBride",
+      "number": 85,
+      "position": "WR",
+      "bio": "Hurdling tight end target monster.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Michael Wilson",
+      "number": 14,
+      "position": "WR",
+      "bio": "Physical boundary receiver.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Budda Baker",
+      "number": 3,
+      "position": "S",
+      "bio": "5’10” human cannonball hitting at 100 mph.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Zaven Collins",
+      "number": 25,
+      "position": "LB",
+      "bio": "6’4” versatile edge setter.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Clipboard Charlie (ARI)",
+      "number": 41,
+      "position": "RB",
+      "bio": "Arizona benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "shades",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Practice-Squad Pete (ARI)",
+      "number": 54,
+      "position": "WR",
+      "bio": "Arizona benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "headband",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Special-Teams Sal (ARI)",
+      "number": 67,
+      "position": "LB",
+      "bio": "Arizona benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    }
+  ],
+  "LAR": [
+    {
+      "name": "Matthew Stafford",
+      "number": 9,
+      "position": "QB",
+      "bio": "No-look sidearm veteran who played through a separated shoulder.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "dreads",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Kyren Williams",
+      "number": 23,
+      "position": "RB",
+      "bio": "Touchdown-scoring engine.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "short",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Puka Nacua",
+      "number": 12,
+      "position": "WR",
+      "bio": "5th-round human bulldozer who laughs after absorbing huge hits.",
+      "uniqueMove": {
+        "id": "pl_puka",
+        "name": "Puka Fearless Collision",
+        "primitive": "dash_slam",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 2.35,
+        "damageMult": 1.5,
+        "tintColor": "#FFA300",
+        "callout": "WAR DADDY ENERGY!! 💥",
+        "fact": "Puka Nacua shattered rookie receiving records while blocking linebackers like a madman.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tutu Atwell",
+      "number": 5,
+      "position": "WR",
+      "bio": "165-lb 4.32 jet.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "curly",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Tyler Higbee",
+      "number": 89,
+      "position": "WR",
+      "bio": "Veteran tight end.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "spiky",
+        "hairColor": "#9CA3AF",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Myles Garrett",
+      "number": 95,
+      "position": "DL",
+      "bio": "Reigning DPOY terrorizing offensive tackles with impossible bend.",
+      "uniqueMove": {
+        "id": "pl_myles",
+        "name": "Myles Garrett Sack Apocalypse",
+        "primitive": "cartoon_gore",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 36,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#DC2626",
+        "callout": "SACKED INTO NEXT TUESDAY!! 🩸",
+        "fact": "Myles Garrett bends around 320-lb tackles like a 272-lb panther and wrecks QBs on contact.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "mustache",
+        "accessory": "none",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Jared Verse",
+      "number": 8,
+      "position": "DL",
+      "bio": "Defensive Rookie of the Year bull-rush monster.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "mohawk",
+        "hairColor": "#D97706",
+        "facialHair": "mustache",
+        "accessory": "chain",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Waterboy Wally (LAR)",
+      "number": 42,
+      "position": "RB",
+      "bio": "Los Angeles benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "curly",
+        "hairColor": "#9CA3AF",
+        "facialHair": "goatee",
+        "accessory": "visor",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Undrafted Urijah (LAR)",
+      "number": 55,
+      "position": "WR",
+      "bio": "Los Angeles benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "dreads",
+        "hairColor": "#FDE047",
+        "facialHair": "goatee",
+        "accessory": "eyeblack",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Preseason Pablo (LAR)",
+      "number": 68,
+      "position": "LB",
+      "bio": "Los Angeles benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "afro",
+        "hairColor": "#FDE047",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    }
+  ],
+  "SF": [
+    {
+      "name": "Brock Purdy",
+      "number": 13,
+      "position": "QB",
+      "bio": "Pick #262 Mr. Irrelevant scrambling like a seasoned vet.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#3F2718",
+        "facialHair": "none",
+        "accessory": "none",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Christian McCaffrey",
+      "number": 23,
+      "position": "RB",
+      "bio": "All-Pro cheat code who runs routes better than most WRs.",
+      "uniqueMove": {
+        "id": "pl_cmc",
+        "name": "CMC All-Purpose Cheat Code",
+        "primitive": "self_buff",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.75,
+        "damageMult": 1.5,
+        "tintColor": "#AA0000",
+        "callout": "RUNS, CATCHES, PROBABLY PUNTS TOO!! 🔥",
+        "fact": "Christian McCaffrey became the 3rd player in NFL history with 1,000 rushing and 1,000 receiving yards in a season.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "short",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "eyeblack",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Brandon Aiyuk",
+      "number": 11,
+      "position": "WR",
+      "bio": "Separation wizard.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "beard",
+        "accessory": "none",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "George Kittle",
+      "number": 85,
+      "position": "WR",
+      "bio": "Giggling pro-wrestling fanatic pancake-blocking everyone in sight.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#F8D5C2",
+        "hairStyle": "flow",
+        "hairColor": "#92400E",
+        "facialHair": "beard",
+        "accessory": "eyeblack",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "Ricky Pearsall",
+      "number": 1,
+      "position": "WR",
+      "bio": "Silky slot playmaker.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "spiky",
+        "hairColor": "#D97706",
+        "facialHair": "beard",
+        "accessory": "chain",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Fred Warner",
+      "number": 54,
+      "position": "LB",
+      "bio": "Best coverage linebacker in football—reads the QB’s mind.",
+      "uniqueMove": {
+        "id": "pl_warner",
+        "name": "All-Pro Fred Mind-Read",
+        "primitive": "crowd_control",
+        "cooldown": 6.8,
+        "duration": 4.6,
+        "radius": 6.6,
+        "damage": 28,
+        "knockback": 12,
+        "speedMult": 1.4,
+        "damageMult": 1.5,
+        "tintColor": "#B3995D",
+        "callout": "I KNEW YOUR PLAY BEFORE THE SNAP!! 🧠",
+        "fact": "Fred Warner runs step-for-step with slot receivers 30 yards downfield while calling the entire defense.",
+        "category": "player"
+      },
+      "isBench": false,
+      "likeness": {
+        "skin": "#6B3E26",
+        "hairStyle": "spiky",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Nick Bosa",
+      "number": 97,
+      "position": "DL",
+      "bio": "Relentless edge technician.",
+      "isBench": false,
+      "likeness": {
+        "skin": "#8D5524",
+        "hairStyle": "afro",
+        "hairColor": "#92400E",
+        "facialHair": "none",
+        "accessory": "headband",
+        "build": "tank"
+      }
+    },
+    {
+      "name": "3rd-String Theo (SF)",
+      "number": 43,
+      "position": "RB",
+      "bio": "San Francisco benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "flow",
+        "hairColor": "#18181B",
+        "facialHair": "none",
+        "accessory": "chain",
+        "build": "normal"
+      }
+    },
+    {
+      "name": "Rookie Randy (SF)",
+      "number": 56,
+      "position": "WR",
+      "bio": "San Francisco benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#E8B89A",
+        "hairStyle": "afro",
+        "hairColor": "#18181B",
+        "facialHair": "mustache",
+        "accessory": "visor",
+        "build": "slim"
+      }
+    },
+    {
+      "name": "Backup Bruno (SF)",
+      "number": 69,
+      "position": "LB",
+      "bio": "San Francisco benchwarmer desperately praying for playing time when a starter gets carted off.",
+      "isBench": true,
+      "likeness": {
+        "skin": "#C6865A",
+        "hairStyle": "bald",
+        "hairColor": "#3F2718",
+        "facialHair": "goatee",
+        "accessory": "none",
+        "build": "normal"
+      }
+    }
+  ]
+}
